@@ -32,7 +32,7 @@
 
 ---
 
-## :man_tech: Tech Stack
+## 💻 Tech Stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,firebase,tailwind,bootstrap,git,github,vscode,figma,postman,npm,vite"/>
