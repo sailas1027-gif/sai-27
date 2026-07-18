@@ -48,7 +48,7 @@ Modern personal portfolio showcasing projects, skills, and experience.
 **Tech Stack:** HTML, CSS, JavaScript, React
 * [Repository]([GitHub Repository])
 
-### :shopping_bags: E-Commerce Website
+### 🛍️ E-Commerce Website
 A responsive online shopping platform with authentication and cart functionality.
 
 **Tech Stack:** React, Node.js, Express, MongoDB
